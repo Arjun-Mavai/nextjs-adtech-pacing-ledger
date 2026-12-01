@@ -1,8 +1,8 @@
 
 # nextjs-adtech-pacing-ledger
 
-Next.js (App Router) and TypeScript service for ad-tech campaign pacing, impression ingestion, ledger accounting, reconciliation, and settlement workflows.
-
+Multi-tenant ad-tech budget pacing, impression ingestion, IVT clawback, and invoice settlement service built with Next.js and TypeScript.
+It tracks campaign slot quotas, account funding buckets, attribution rollups, and period reconciliation with Vitest coverage.
 ## Setup and Commands
 
 ```bash
